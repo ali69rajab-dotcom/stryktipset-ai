@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="sv"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Stryktipset AI Live</title>
+<style>
+:root{color-scheme:dark;--bg:#0b1220;--p:#142137;--line:#2c405d;--txt:#edf4ff;--muted:#a2b2c8;--green:#4cdaa0;--gold:#f2c76f;--red:#ff9e96}
+*{box-sizing:border-box}body{margin:0;background:linear-gradient(135deg,#09111e,#112039);color:var(--txt);font:15px/1.5 system-ui,Arial}.wrap{max-width:1120px;margin:auto;padding:24px 16px 50px}
+header{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap}h1{font-size:clamp(28px,5vw,42px);margin:0}h2{font-size:19px;margin:0 0 7px}.muted{color:var(--muted)}.tag{border:1px solid #34775e;color:var(--green);border-radius:20px;padding:6px 12px;font-size:12px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:20px 0}.card,.panel{background:var(--p);border:1px solid var(--line);border-radius:15px;padding:15px}.card b{font-size:24px;display:block}.card span{font-size:12px;color:var(--muted)}
+.grid{display:grid;grid-template-columns:1.5fr .7fr;gap:14px}.match{display:grid;grid-template-columns:26px minmax(100px,1fr) repeat(2,minmax(150px,.8fr));gap:9px;align-items:center;padding:11px 0;border-top:1px solid #293b55}.match:first-of-type{border:0}.teams{font-weight:650}.teams small{display:block;color:var(--muted);font-size:11px;font-weight:400}.triple{display:grid;grid-template-columns:repeat(3,1fr);gap:4px}.triple span{background:#0b1729;padding:7px 3px;text-align:center;border-radius:7px;font-size:12px}.triple .hot{color:var(--green);border:1px solid #39795f}.label{font-size:11px;color:var(--muted);margin-bottom:4px}.box{background:#0b1729;border:1px solid #2c405d;border-radius:11px;padding:12px;margin:12px 0}.box b{font-size:22px}.box p{font-size:12px;color:var(--muted);margin:4px 0}
+button{border:0;border-radius:9px;padding:11px 14px;background:var(--green);color:#082116;font-weight:750;cursor:pointer}button.secondary{background:#263b59;color:var(--txt);border:1px solid #405776}button:disabled{opacity:.45;cursor:not-allowed}.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+input{background:#0b1729;color:var(--txt);border:1px solid #405776;border-radius:8px;padding:9px;width:100%}.status{font-size:12px;margin-top:10px}.ok{color:var(--green)}.warn{color:var(--gold)}.bad{color:var(--red)}
+.rows{display:grid;grid-template-columns:repeat(auto-fit,minmax(235px,1fr));gap:7px;margin-top:12px}.row{display:flex;justify-content:space-between;gap:8px;background:#0b1729;border:1px solid #293c57;padding:9px;border-radius:8px;font-variant-numeric:tabular-nums}.row strong{letter-spacing:1px;color:var(--green)}.small{font-size:12px;color:var(--muted)}
+.approval{border:1px solid #6c5a31;background:#282315;border-radius:12px;padding:13px;margin-top:14px}.approval label{display:flex;gap:9px;align-items:flex-start;font-size:13px}.approval input{width:auto;margin-top:4px}
+footer{font-size:12px;color:var(--muted);margin-top:22px}
+@media(max-width:850px){.grid{grid-template-columns:1fr}}@media(max-width:600px){.match{grid-template-columns:22px 1fr}.match>div:nth-child(3),.match>div:nth-child(4){grid-column:2}.cards{gap:6px}.card{padding:10px}.card b{font-size:20px}}
+</style></head>
+<body><main class="wrap">
+<header><div><h1>Stryktipset <span style="color:var(--green)">AI Live</span></h1><div class="muted">Automatisk kuponghämtning · värdeanalys · systemförslag</div></div><div class="tag">100 KR / OMGÅNG · GODKÄNNANDE KRÄVS</div></header>
+<div class="cards"><div class="card"><b>100 kr</b><span>Fast maxbudget</span></div><div class="card"><b>100</b><span>Rader à 1 kr</span></div><div class="card"><b id="drawno">–</b><span>Aktuell omgång</span></div></div>
+<div class="grid"><section class="panel"><h2>Veckans kupong</h2><p class="small" id="meta">Hämtar senaste publicerade kupong…</p><div id="matches"></div><div class="actions"><button id="refresh">Uppdatera data</button><button id="build" disabled>Skapa 100 rader</button></div><div id="status" class="status"></div></section>
+<aside class="panel"><h2>Modell & kontroll</h2><p class="small">Sannolikhet beräknas från odds med borttagen marginal när odds finns. Om odds saknas används folkets streck som reservproxy och märks tydligt.</p>
+<div class="box"><div class="label">Balans mellan träffchans och värde</div><b>75 / 25</b><p>75 % träffsannolikhet · 25 % värde mot strecken.</p></div>
+<label class="label" for="lambda">Värdevikt (%)</label><input id="lambda" type="number" min="0" max="40" value="25">
+<div class="box"><b id="quality">–</b><p>Datakvalitet: andel matcher med oddsbaserad sannolikhet.</p></div>
+<div class="small">Inga spel placeras automatiskt. Du granskar och godkänner raderna innan du själv lämnar in dem hos Svenska Spel.</div></aside></div>
+<section class="panel" id="result" style="margin-top:14px;display:none"><h2>Förslag – inväntar ditt godkännande</h2><p class="small" id="sum"></p><div id="rows" class="rows"></div>
+<div class="approval"><label><input type="checkbox" id="approve"><span>Jag har granskat kupongen och godkänner att detta system exporteras som ett förslag. Jag förstår att detta inte garanterar vinst och att insatsen är 100 kr.</span></label>
+<div class="actions"><button id="csv" disabled>Ladda ner CSV</button><button class="secondary" id="copy" disabled>Kopiera rader</button></div></div></section>
+<footer>Datakälla: Svenska Spels inofficiella JSON-gränssnitt. Det kan ändras utan förvarning. Uppdatering sker via projektets schemalagda pipeline. Spela ansvarsfullt – 18+.</footer>
+</main><script src="app.js"></script></body></html>
