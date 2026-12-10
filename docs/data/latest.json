@@ -1,5 +1,309 @@
 {
-  "drawNumber": null,
-  "matches": [],
-  "note": "Run python fetch_data.py to fetch the current live coupon."
+  "drawNumber": 4983,
+  "drawState": "Open",
+  "regCloseTime": "2026-12-12T15:59:00+01:00",
+  "rowPrice": "1,00",
+  "fetchedAt": "2026-12-10T15:20:47.234271+00:00",
+  "source": "Svenska Spel JSON (inofficiellt gränssnitt)",
+  "matches": [
+    {
+      "number": 1,
+      "home": "Manchester City",
+      "away": "Chelsea",
+      "league": "Premier League",
+      "kickoff": "2026-12-12T18:30:00+01:00",
+      "prob": [
+        61.92,
+        19.97,
+        18.12
+      ],
+      "streck": [
+        57.0,
+        24.0,
+        19.0
+      ],
+      "odds": [
+        1.58,
+        4.9,
+        5.4
+      ],
+      "source": "odds"
+    },
+    {
+      "number": 2,
+      "home": "Liverpool",
+      "away": "Leeds",
+      "league": "Premier League",
+      "kickoff": "2026-12-12T16:00:00+01:00",
+      "prob": [
+        53.78,
+        24.47,
+        21.75
+      ],
+      "streck": [
+        59.0,
+        23.0,
+        18.0
+      ],
+      "odds": [
+        1.82,
+        4.0,
+        4.5
+      ],
+      "source": "odds"
+    },
+    {
+      "number": 3,
+      "home": "Ipswich",
+      "away": "Newcastle",
+      "league": "Premier League",
+      "kickoff": "2026-12-12T16:00:00+01:00",
+      "prob": [
+        28.8,
+        25.44,
+        45.76
+      ],
+      "streck": [
+        30.0,
+        25.0,
+        45.0
+      ],
+      "odds": [
+        3.4,
+        3.85,
+        2.14
+      ],
+      "source": "odds"
+    },
+    {
+      "number": 4,
+      "home": "Fulham",
+      "away": "Brentford",
+      "league": "Premier League",
+      "kickoff": "2026-12-12T16:00:00+01:00",
+      "prob": [
+        32.19,
+        26.9,
+        40.91
+      ],
+      "streck": [
+        33.0,
+        28.0,
+        39.0
+      ],
+      "odds": [
+        3.05,
+        3.65,
+        2.4
+      ],
+      "source": "odds"
+    },
+    {
+      "number": 5,
+      "home": "Blackburn",
+      "away": "Derby",
+      "league": "Championship",
+      "kickoff": "2026-12-12T16:00:00+01:00",
+      "prob": [
+        46.84,
+        27.31,
+        25.85
+      ],
+      "streck": [
+        61.0,
+        21.0,
+        18.0
+      ],
+      "odds": [
+        2.07,
+        3.55,
+        3.75
+      ],
+      "source": "odds"
+    },
+    {
+      "number": 6,
+      "home": "Cardiff",
+      "away": "Southampton",
+      "league": "Championship",
+      "kickoff": "2026-12-12T16:00:00+01:00",
+      "prob": [
+        32.31,
+        24.23,
+        43.46
+      ],
+      "streck": [
+        33.0,
+        25.0,
+        42.0
+      ],
+      "odds": [
+        3.0,
+        4.0,
+        2.23
+      ],
+      "source": "odds"
+    },
+    {
+      "number": 7,
+      "home": "Charlton",
+      "away": "Swansea",
+      "league": "Championship",
+      "kickoff": "2026-12-12T16:00:00+01:00",
+      "prob": [
+        28.43,
+        27.62,
+        43.94
+      ],
+      "streck": [
+        33.0,
+        27.0,
+        40.0
+      ],
+      "odds": [
+        3.4,
+        3.5,
+        2.2
+      ],
+      "source": "odds"
+    },
+    {
+      "number": 8,
+      "home": "Portsmouth",
+      "away": "Birmingham",
+      "league": "Championship",
+      "kickoff": "2026-12-12T16:00:00+01:00",
+      "prob": [
+        32.48,
+        28.24,
+        39.28
+      ],
+      "streck": [
+        35.0,
+        28.0,
+        37.0
+      ],
+      "odds": [
+        3.0,
+        3.45,
+        2.48
+      ],
+      "source": "odds"
+    },
+    {
+      "number": 9,
+      "home": "Sheffield U",
+      "away": "Burnley",
+      "league": "Championship",
+      "kickoff": "2026-12-12T16:00:00+01:00",
+      "prob": [
+        51.37,
+        25.08,
+        23.55
+      ],
+      "streck": [
+        59.0,
+        23.0,
+        18.0
+      ],
+      "odds": [
+        1.88,
+        3.85,
+        4.1
+      ],
+      "source": "odds"
+    },
+    {
+      "number": 10,
+      "home": "West Ham",
+      "away": "Bristol City",
+      "league": "Championship",
+      "kickoff": "2026-12-12T16:00:00+01:00",
+      "prob": [
+        67.15,
+        19.87,
+        12.98
+      ],
+      "streck": [
+        68.0,
+        18.0,
+        14.0
+      ],
+      "odds": [
+        1.45,
+        4.9,
+        7.5
+      ],
+      "source": "odds"
+    },
+    {
+      "number": 11,
+      "home": "Wolverhampton",
+      "away": "Millwall",
+      "league": "Championship",
+      "kickoff": "2026-12-12T16:00:00+01:00",
+      "prob": [
+        63.93,
+        21.12,
+        14.95
+      ],
+      "streck": [
+        71.0,
+        15.0,
+        14.0
+      ],
+      "odds": [
+        1.52,
+        4.6,
+        6.5
+      ],
+      "source": "odds"
+    },
+    {
+      "number": 12,
+      "home": "Milton Keynes Dons",
+      "away": "Cambridge",
+      "league": "League One",
+      "kickoff": "2026-12-12T16:00:00+01:00",
+      "prob": [
+        47.74,
+        25.77,
+        26.49
+      ],
+      "streck": [
+        49.0,
+        28.0,
+        23.0
+      ],
+      "odds": [
+        1.97,
+        3.65,
+        3.55
+      ],
+      "source": "odds"
+    },
+    {
+      "number": 13,
+      "home": "Notts County",
+      "away": "Plymouth",
+      "league": "League One",
+      "kickoff": "2026-12-12T16:00:00+01:00",
+      "prob": [
+        38.58,
+        26.04,
+        35.38
+      ],
+      "streck": [
+        39.0,
+        31.0,
+        30.0
+      ],
+      "odds": [
+        2.43,
+        3.6,
+        2.65
+      ],
+      "source": "odds"
+    }
+  ]
 }
