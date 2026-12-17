@@ -3,7 +3,7 @@
   "drawState": "Open",
   "regCloseTime": "2026-12-19T15:59:00+01:00",
   "rowPrice": "1,00",
-  "fetchedAt": "2026-12-17T18:59:56.370040+00:00",
+  "fetchedAt": "2026-12-17T19:50:59.853892+00:00",
   "source": "Svenska Spel JSON (inofficiellt gränssnitt)",
   "matches": [
     {
@@ -13,9 +13,9 @@
       "league": "Premier League",
       "kickoff": "2026-12-19T18:30:00+01:00",
       "prob": [
-        51.3,
-        24.8,
-        23.9
+        52.28,
+        24.44,
+        23.28
       ],
       "streck": [
         59.0,
@@ -23,9 +23,9 @@
         17.0
       ],
       "odds": [
-        1.91,
-        3.95,
-        4.1
+        1.87,
+        4.0,
+        4.2
       ],
       "source": "odds"
     },
@@ -202,8 +202,8 @@
         17.32
       ],
       "streck": [
-        65.0,
-        20.0,
+        66.0,
+        19.0,
         15.0
       ],
       "odds": [
