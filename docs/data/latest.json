@@ -3,7 +3,7 @@
   "drawState": "Open",
   "regCloseTime": "2026-12-26T15:59:00+01:00",
   "rowPrice": "1,00",
-  "fetchedAt": "2026-12-22T05:04:46.948603+00:00",
+  "fetchedAt": "2026-12-22T06:00:03.760592+00:00",
   "source": "Svenska Spel JSON (inofficiellt gränssnitt)",
   "matches": [
     {
@@ -88,8 +88,8 @@
       ],
       "streck": [
         32.0,
-        25.0,
-        43.0
+        24.0,
+        44.0
       ],
       "odds": [
         4.0,
