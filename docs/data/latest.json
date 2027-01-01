@@ -3,7 +3,7 @@
   "drawState": "Open",
   "regCloseTime": "2027-01-02T15:59:00+01:00",
   "rowPrice": "1,00",
-  "fetchedAt": "2026-12-31T23:48:15.784416+00:00",
+  "fetchedAt": "2027-01-01T01:26:05.707252+00:00",
   "source": "Svenska Spel JSON (inofficiellt gränssnitt)",
   "matches": [
     {
@@ -174,9 +174,9 @@
       "league": "League One",
       "kickoff": "2027-01-02T16:00:00+01:00",
       "prob": [
-        41.68,
-        27.58,
-        30.74
+        42.06,
+        27.19,
+        30.75
       ],
       "streck": [
         56.0,
@@ -184,8 +184,8 @@
         18.0
       ],
       "odds": [
-        2.25,
-        3.4,
+        2.23,
+        3.45,
         3.05
       ],
       "source": "odds"
